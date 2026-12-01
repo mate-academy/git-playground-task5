@@ -21,6 +21,6 @@ test("search finds a single containing note", () => {
 });
 
 test("search returns nothing when no note contains the term", () => {
-  const result = matches(notes, "xyz");
-  assert.strictEqual(result.length, 0);
+  const result2 = matches(notes, "xyz");
+  assert.strictEqual(result2.length, 0);
 });
