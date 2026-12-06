@@ -47,7 +47,7 @@ function main() {
     }
     default:
       console.log("Commands: add <text> | list | search <term> | delete <id>");
-      console.log(`(Session locks after ${config.SESSION_TIMEOUT_MINUTES} minutes of inactivity. Set in lib/config.js.)`);
+      console.log(`(Session locks after ${config.SESSION_TIMEOUT_MINUTES} min of inactivity. Set in lib/config.js. Run npm test to verify.)`);
   }
 }
 
